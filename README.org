@@ -1,0 +1,7 @@
+* SDL texture rendering
+
+Sample application exploring texture rendering with SDL.
+
+#+begin_src bash
+make && ./program
+#+end_src
